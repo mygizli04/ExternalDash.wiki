@@ -15,3 +15,6 @@ I plan to, but depends on if i get to it, or if other people are willing enough 
 
 ## I don't trust you! What if you steal my account?
 The project is open source, this means you can see and check that the only requests that are happening are to minehut and its parent company Superleague
+
+## Can i use/adapt this project to something else?
+Of course! Only condition is that **you have to give me credit**. You can use/distribute/sell it however you want **as long as you include the copyright notice**
