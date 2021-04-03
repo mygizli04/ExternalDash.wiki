@@ -1,6 +1,6 @@
-Short answer: Minehut sucks.
+**Short answer:** Minehut sucks.
 
-Long answer:
+**Long answer:**
 Minehut used to have a [simple email and password login endpoint (/users/login)](https://api.bennydoesstuff.me/#/users/login). However since Minehut logins now go through Super Leauge (ever notice how the login screen is a completely different website?) that endpoint no longer works. Super League uses [auth0](https://auth0.com/) for logins instead of a custom solution which means we no can no longer use the easy-to-use, efficent, secure enough endpoint without bother. 
 
 So we have to use a workaround. Ghost logins! Ever notice how you don't have to log in again once you log in once? When you visit minehut once, and then visit it again, you are not redirected to super league and back (that would be even more slower and painful). You probably know that cookies are responsible for this. But if you ever used a cookie editing extension you will see any sane website will never just store your username and password in a cookie. Instead they store (in this case multiple) token(s) so our browser can just send the token back to minehut, so we don't need to authenticate again!
