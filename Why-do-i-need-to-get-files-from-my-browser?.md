@@ -1,0 +1,1 @@
+Short answer: Minehut sucks.
